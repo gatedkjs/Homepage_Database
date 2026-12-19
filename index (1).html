@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gatedkjs | 임베디드를 공부하는 지연</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 상단 메뉴 -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#home"><span class="dot"></span>gatedkjs</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skill">Skill</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#hobby">Hobby</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 첫 화면 -->
+  <section class="hero" id="home">
+    <div class="avatar"><img src="me.jpg" alt="지연 프로필 사진"></div>
+    <h1 class="typing">
+      <span id="line1"></span><br>
+      <span id="line2"></span><span class="cursor">|</span>
+    </h1>
+    <p class="hero-sub">정보통신공학과 · 임베디드 소프트웨어를 꿈꾸는 학생</p>
+  </section>
+
+  <!-- 소개 -->
+  <section class="about" id="about">
+    <h2 class="big-title">About Me</h2>
+    <div class="about-box">
+      <div class="about-art">
+        <img src="me_full.jpg" alt="지연 사진">
+      </div>
+      <div class="about-text">
+        <ul>
+          <li>하드웨어 가까이에서 동작하는 코드를 좋아하는</li>
+          <li>C/C++로 꾸준히 공부하는</li>
+          <li>데이터가 저장되는 원리까지 궁금해하는</li>
+        </ul>
+        <p class="sign">예비 임베디드 소프트웨어 엔지니어 <strong>함지연</strong>입니다 🐱</p>
+        <p class="note">정보통신공학과 23학번으로 4학년 1학기를 마치고 졸업까지 한 학기를 남겨 두고 있어요.
+          고양이를 정말 좋아합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 경력·기술 표 -->
+  <section class="grid-sec" id="skill">
+    <div class="grid">
+      <div class="cell">
+        <h3><span>🎓</span>Education</h3>
+        <p><b>2023 ~</b> 정보통신공학과 재학</p>
+        <p><b>2026</b> 4학년 1학기 수료, 한 학기 남음</p>
+      </div>
+      <div class="cell">
+        <h3><span>💡</span>Skill</h3>
+        <div class="chips">
+          <span>C / C++ <em>주력</em></span>
+          <span>Python</span>
+          <span>PostgreSQL</span>
+          <span>Git · GitHub</span>
+        </div>
+      </div>
+      <div class="cell">
+        <h3><span>📝</span>Plan</h3>
+        <p><b>이번 겨울방학</b> 토익 · 토플 준비</p>
+        <p><b>내년 1학기</b> 정보처리기사 실기 1회 준비</p>
+        <p><b>앞으로</b> 임베디드 프로젝트 더 진행, 부트캠프 알아보는 중</p>
+      </div>
+      <div class="cell" id="portfolio">
+        <h3><span>📁</span>Portfolio</h3>
+        <p><b>FirmLink</b> <small>데이터베이스 체계 텀프로젝트</small></p>
+        <p>IoT 기기 펌웨어 배포·업데이트 이력 관리 시스템 (Python · PostgreSQL).
+          "같은 모델에만 배포", "버전 내리기 금지" 같은 규칙을 DB 제약조건과 트랜잭션으로 지키도록 설계했어요.</p>
+        <a class="icon-link" href="https://github.com/gatedkjs" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+          github.com/gatedkjs
+        </a>
+      </div>
+    </div>
+    <p class="reflect">데이터베이스 체계 수업을 들으며 데이터가 저장되고 처리되는 과정을 따라가 보니,
+      컴퓨터 구조를 더 깊이 이해하게 되었고 데이터 분야에도 관심이 생겼습니다.</p>
+  </section>
+
+  <!-- 취미 -->
+  <section class="hobby" id="hobby">
+    <h2 class="big-title">Hobby</h2>
+    <div class="hobby-cards">
+      <figure class="hcard">
+        <button class="zoom" data-src="game.jpg" aria-label="게임 사진 크게 보기"><img src="game.jpg" alt="오버워치 게임 대표 이미지" loading="lazy"></button>
+        <figcaption><b>🎮 게임</b>오버워치를 즐겨 해요.<small>이미지 © Blizzard Entertainment</small></figcaption>
+      </figure>
+      <figure class="hcard">
+        <button class="zoom" data-src="art.jpg" aria-label="그림 사진 크게 보기"><img src="art.jpg" alt="직접 그린 민화 세 점: 꽃병 그림, 모란과 나비, 책가도" loading="lazy"></button>
+        <figcaption><b>🎨 그림 그리기</b>제가 그린 그림 사진입니다.</figcaption>
+      </figure>
+      <figure class="hcard">
+        <button class="zoom" data-src="sing.jpg" aria-label="노래 사진 크게 보기"><img src="sing.jpg" alt="마이크가 있는 녹음실" loading="lazy"></button>
+        <figcaption><b>🎤 노래 부르기</b>노래 부르는 걸 좋아해요.</figcaption>
+      </figure>
+    </div>
+    <p class="zoom-hint">사진을 누르면 크게 볼 수 있어요.</p>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" aria-label="닫기">×</button>
+      <img id="lb-img" alt="">
+    </div>
+  </section>
+
+  <!-- 연락처 -->
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-icons">
+      <a href="mailto:fun7201@gmail.com" aria-label="이메일">
+        <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.6-8-5.6zM5.3 7 12 11.6 18.7 7H5.3z"/></svg>
+      </a>
+      <a href="https://github.com/gatedkjs" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+      </a>
+    </div>
+    <p class="mail">fun7201@gmail.com</p>
+  </section>
+
+  <footer>© 2026 gatedkjs</footer>
+
+  <script>
+    // 첫 화면 글자가 한 글자씩 써지는 효과
+    const lines = ["안녕하세요.", "저는 함지연입니다 :)"];
+    const els = [document.getElementById("line1"), document.getElementById("line2")];
+    let li = 0, ci = 0;
+    function type() {
+      if (li >= lines.length) return;
+      els[li].textContent = lines[li].slice(0, ++ci);
+      if (ci >= lines[li].length) { li++; ci = 0; setTimeout(type, 400); }
+      else setTimeout(type, 120);
+    }
+    type();
+
+    // 스크롤하면 메뉴에 그림자
+    const nav = document.getElementById("nav");
+    window.addEventListener("scroll", () => nav.classList.toggle("scrolled", window.scrollY > 10));
+    // 취미 사진 크게 보기
+    const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img");
+    document.querySelectorAll(".zoom").forEach(b => b.addEventListener("click", () => {
+      lbImg.src = b.dataset.src; lbImg.alt = b.querySelector("img").alt; lb.hidden = false;
+    }));
+    lb.addEventListener("click", () => { lb.hidden = true; });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") lb.hidden = true; });
+  </script>
+</body>
+</html>
